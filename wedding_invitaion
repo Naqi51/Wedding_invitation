@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Naqiuddin and Arfath nikah invitation</title>
+<meta name="claude:search" content="Islamic wedding invitation page with Bismillah, a Quran verse, roman English shayari, nikah and walima details, and a play button for a background nasheed. Emerald green and gold mihrab-arch design. Also called nikah card, shaadi card, walima invite.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* Layout: one centred column on a deep emerald ground with a star lattice; a gold mihrab arch holds the couple's names, then verse, shayari, two event cards, dua. Single deliberate theme. */
+:root{
+  --emerald:#0b3d33;
+  --emerald-deep:#072a23;
+  --gold:#d4af6a;
+  --gold-soft:#e8cf9b;
+  --ivory:#f6f0e1;
+  --ink:#0e2f28;
+  --display:'Cormorant Garamond',Georgia,serif;
+  --arabic:'Amiri','Traditional Arabic',serif;
+  --body:'Jost',system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{
+  background:var(--emerald-deep);
+  color:var(--ivory);
+  font-family:var(--body);
+  font-weight:300;
+  line-height:1.6;
+  padding-block:0 6rem;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23d4af6a' stroke-opacity='.13' stroke-width='1'%3E%3Cpath d='M40 6l8 14 15-5-5 15 14 8-14 8 5 15-15-5-8 14-8-14-15 5 5-15-14-8 14-8-5-15 15 5z'/%3E%3C/g%3E%3C/svg%3E");
+}
+.wrap{max-width:560px;margin-inline:auto;display:flex;flex-direction:column;align-items:center;text-align:center}
+h1,h2,h3,p{margin:0}
+.eyebrow{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+.ar{font-family:var(--arabic);direction:rtl}
+
+/* hero */
+.hero{padding-top:calc(env(safe-area-inset-top,0px) + 2.5rem);display:flex;flex-direction:column;align-items:center;gap:1.1rem;width:100%}
+.bismillah{font-size:clamp(1.7rem,6vw,2.2rem);color:var(--gold-soft);line-height:1.8}
+.arch{
+  width:100%;margin-top:.6rem;
+  border:1.5px solid var(--gold);
+  border-radius:999px 999px 14px 14px / 260px 260px 14px 14px;
+  padding:4.5rem 1.5rem 3rem;
+  background:linear-gradient(180deg,rgba(212,175,106,.10),rgba(212,175,106,0) 70%);
+  position:relative;
+  display:flex;flex-direction:column;align-items:center;gap:.9rem;
+}
+.arch::before{content:"";position:absolute;inset:7px;border:1px solid rgba(212,175,106,.4);border-radius:inherit;pointer-events:none}
+.names{font-family:var(--display);font-weight:500;font-size:clamp(2.3rem,10vw,3.4rem);line-height:1.05;text-wrap:balance;color:var(--ivory)}
+.amp{font-family:var(--display);font-style:italic;font-size:2rem;color:var(--gold)}
+.arch p{max-width:30ch;color:rgba(246,240,225,.8)}
+.date-line{font-family:var(--display);font-size:1.35rem;color:var(--gold-soft);letter-spacing:.04em}
+.count{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+
+/* play button */
+.play{
+  margin-top:1.4rem;display:inline-flex;align-items:center;gap:.8rem;
+  background:var(--gold);color:var(--emerald-deep);border:0;border-radius:999px;
+  padding:.8rem 1.5rem;font:500 .85rem var(--body);letter-spacing:.14em;text-transform:uppercase;cursor:pointer;
+}
+.play:focus-visible,.fab:focus-visible,.map:focus-visible{outline:2px solid var(--ivory);outline-offset:3px}
+.eq{display:inline-flex;align-items:flex-end;gap:2px;height:14px}
+.eq i{width:3px;background:currentColor;height:4px;border-radius:1px}
+.playing .eq i{animation:bar 900ms ease-in-out infinite alternate}
+.playing .eq i:nth-child(2){animation-delay:-300ms}
+.playing .eq i:nth-child(3){animation-delay:-600ms}
+@keyframes bar{from{height:3px}to{height:14px}}
+.hint{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)!important}
+.fab{
+  position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));
+  width:52px;height:52px;border-radius:50%;border:1.5px solid var(--gold);
+  background:var(--emerald);color:var(--gold);display:grid;place-items:center;cursor:pointer;z-index:5;
+}
+.fab .eq{height:16px}
+
+/* sections */
+section{width:100%;padding-top:3.5rem;display:flex;flex-direction:column;align-items:center;gap:1rem}
+.rule{width:64px;height:1px;background:var(--gold);opacity:.7}
+.verse{font-size:clamp(1.35rem,5vw,1.75rem);line-height:2.1;color:var(--ivory);max-width:30ch}
+.verse-en{font-family:var(--display);font-style:italic;font-size:1.2rem;line-height:1.55;max-width:36ch;color:rgba(246,240,225,.85)}
+.cite{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.shayari{font-family:var(--display);font-style:italic;font-size:1.4rem;line-height:1.55;color:var(--gold-soft);max-width:30ch}
+.shayari + .shayari{margin-top:.8rem}
+.lead{font-family:var(--display);font-size:1.15rem;max-width:38ch;color:rgba(246,240,225,.88)}
+
+/* event cards */
+.events{display:grid;gap:1.1rem;width:100%;margin-top:.6rem}
+.card{
+  background:var(--ivory);color:var(--ink);border-radius:6px;
+  padding:2rem 1.5rem 1.7rem;display:flex;flex-direction:column;align-items:center;gap:.5rem;
+  outline:1px solid var(--gold);outline-offset:-8px;
+}
+.card .eyebrow{color:#8a6a2c}
+.card h3{font-family:var(--display);font-weight:600;font-size:2rem;line-height:1.1}
+.when{font-family:var(--display);font-size:1.3rem;font-weight:500}
+.card .time{font-size:.95rem}
+.where{font-weight:400;margin-top:.4rem}
+.where small{display:block;font-weight:300;font-size:.9rem;color:#3d5a52}
+.map{
+  margin-top:.7rem;color:var(--ink);font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;
+  text-decoration:none;border-bottom:1px solid #8a6a2c;padding-bottom:2px;
+}
+.dua{font-size:1.6rem;line-height:2;color:var(--gold-soft)}
+.dua-en{font-family:var(--display);font-style:italic;font-size:1.1rem;max-width:36ch;color:rgba(246,240,225,.85)}
+.foot{margin-top:2.5rem;font-size:.8rem;letter-spacing:.14em;color:rgba(246,240,225,.6)}
+@media (prefers-reduced-motion:reduce){.playing .eq i{animation:none;height:10px}}
+</style>
+</head>
+<body>
+
+<audio id="song" src="nasheed.mp3" loop preload="auto"></audio>
+
+<button class="fab" id="fab" aria-label="Play or pause nasheed" type="button">
+  <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+</button>
+
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Nikah invitation</p>
+    <p class="bismillah ar" lang="ar">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+    <div class="arch">
+      <p class="eyebrow">Together with their families</p>
+      <h1 class="names">Mohammad Naqiuddin</h1>
+      <span class="amp">&amp;</span>
+      <h1 class="names">Arfath Rahmani</h1>
+      <p>request the honour of your presence and duas on the day of their nikah.</p>
+      <p class="date-line">Sunday, 27 December 2026</p>
+      <p class="count" id="count"></p>
+      <button class="play" id="play" type="button">
+        <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span id="playLabel">Play nasheed</span>
+      </button>
+      <p class="hint" id="hint" hidden>Tap anywhere to start the nasheed</p>
+    </div>
+  </header>
+
+  <section>
+    <div class="rule"></div>
+    <p class="verse ar" lang="ar">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
+    <p class="verse-en">“And among His signs is this: that He created for you mates from among yourselves, that you may dwell in tranquility with them, and He has put love and mercy between your hearts.”</p>
+    <p class="cite">Surah Ar-Rum &middot; 30:21</p>
+  </section>
+
+  <section>
+    <p class="shayari">Do dil milaaye Rab ne, ek pyaara rishta banaya,<br>Nikah ke naam par apni rehmat ka saaya banaya.</p>
+    <p class="shayari">Aap ki duaon se mukammal ho khushi ka sama,<br>Aap ke qadam se mehak uthe hamari mehfil ka jahan.</p>
+  </section>
+
+  <section>
+    <p class="eyebrow">Programme</p>
+    <div class="events">
+      <article class="card">
+        <p class="eyebrow">The Nikah</p>
+        <h3>Nikah</h3>
+        <p class="when">Sunday, 27 December 2026</p>
+        <p class="time">After Asr namaz</p>
+        <p class="where">Mohammadiya Masjid<small>Venue: National Palace, Karimnagar</small></p>
+        <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=National+Palace+Karimnagar" target="_blank" rel="noopener">Open in Maps</a>
+      </article>
+      <article class="card">
+        <p class="eyebrow">The Reception</p>
+        <h3>Walima</h3>
+        <p class="when">Monday, 28 December 2026</p>
+        <p class="where">Decent Function Hall<small>Moghalpura, Peddapalli</small></p>
+        <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Decent+Function+Hall+Moghalpura+Peddapalli" target="_blank" rel="noopener">Open in Maps</a>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <div class="rule"></div>
+    <p class="dua ar" lang="ar">بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+    <p class="dua-en">May Allah bless you both, shower His blessings upon you, and unite you in goodness.</p>
+    <p class="lead">Your presence and duas will make our day complete. Jazakumullah khairan.</p>
+    <p class="foot">Naqiuddin &amp; Arfath &middot; 27 &amp; 28 December 2026</p>
+  </section>
+</main>
+
+<script>
+(function(){
+  var a=document.getElementById('song'),
+      btn=document.getElementById('play'),
+      fab=document.getElementById('fab'),
+      lab=document.getElementById('playLabel');
+  function sync(){
+    var on=!a.paused;
+    document.body.classList.toggle('playing',on);
+    lab.textContent=on?'Pause nasheed':'Play nasheed';
+  }
+  function toggle(){
+    if(a.paused){var p=a.play();if(p&&p.catch)p.catch(function(){});}else{a.pause();}
+  }
+  btn.addEventListener('click',toggle);
+  fab.addEventListener('click',toggle);
+  a.addEventListener('play',sync);a.addEventListener('pause',sync);
+
+  /* Try to start on load. Browsers often block this until the first touch, click or key press, so the first one anywhere on the page starts the nasheed. */
+  var hint=document.getElementById('hint'),started=false;
+  function onFirst(e){
+    if(started)return;
+    if(e.target&&e.target.closest&&e.target.closest('#play,#fab'))return;
+    started=true;detach();
+    var p=a.play();if(p&&p.catch)p.catch(function(){});
+  }
+  var evs=['pointerdown','touchend','click','keydown'];
+  function detach(){evs.forEach(function(n){document.removeEventListener(n,onFirst,true)});hint.hidden=true;}
+  a.addEventListener('playing',function(){started=true;detach();});
+  var first=a.play();
+  if(first&&first.catch){first.catch(function(){
+    hint.hidden=false;
+    evs.forEach(function(n){document.addEventListener(n,onFirst,true)});
+  });}
+
+  var c=document.getElementById('count');
+  var days=Math.ceil((new Date(2026,11,27)-new Date(new Date().setHours(0,0,0,0)))/864e5);
+  if(days>1)c.textContent=days+' days to go';
+  else if(days===1)c.textContent='Tomorrow, insha Allah';
+  else if(days===0)c.textContent='Today, alhamdulillah';
+})();
+</script>
+
+</body>
+</html>
